@@ -2,7 +2,7 @@
 
 `[wpex_flag_icon country="us" height="500px" width="500px"]`
 
-## Background style flag with fixed percent width
+## "Background style" flag with fixed percent width
 
 `[wpex_flag_icon country="us" width="50%"]`
 
