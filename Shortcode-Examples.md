@@ -4,7 +4,7 @@
 
 ## Background style flag with fixed percent width
 
-`[wpex_flag_icon country="us" height="50%"]`
+`[wpex_flag_icon country="us" width="50%"]`
 
 ## Inline
 
